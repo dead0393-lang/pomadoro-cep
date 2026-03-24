@@ -1,0 +1,16 @@
+﻿<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="body" x1="20" y1="24" x2="96" y2="110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF7A59"/>
+      <stop offset="1" stop-color="#FF4D6D"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="45" y1="12" x2="77" y2="34" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8AF7A6"/>
+      <stop offset="1" stop-color="#32C98D"/>
+    </linearGradient>
+  </defs>
+  <path d="M64 36C39.7 36 20 55.1 20 78.8C20 102.5 39.7 116 64 116C88.3 116 108 102.5 108 78.8C108 55.1 88.3 36 64 36Z" fill="url(#body)"/>
+  <path d="M58.5 18C63.2 21.3 67.1 25.8 69.2 31C61.9 28 52.7 27.3 45 31.6C47 24.6 51.9 19.5 58.5 18Z" fill="url(#leaf)"/>
+  <path d="M69.6 17C77.1 17.5 84.3 21.7 88 28.3C80.8 26.1 73 27.2 67.2 31.4C67.2 26.2 68 21.4 69.6 17Z" fill="url(#leaf)"/>
+  <ellipse cx="49" cy="70" rx="11" ry="18" fill="white" fill-opacity="0.1"/>
+</svg>

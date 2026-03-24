@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pomadoro Timer</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+    <div class="app-shell">
+        <div class="ambient ambient-one"></div>
+        <div class="ambient ambient-two"></div>
+
+        <button class="settings-toggle" id="settings-toggle" type="button" aria-label="Настройки" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19.14 12.94c.04-.31.06-.63.06-.94s-.02-.63-.06-.94l2.03-1.58a.5.5 0 0 0 .12-.64l-1.92-3.32a.5.5 0 0 0-.6-.22l-2.39.96a7.03 7.03 0 0 0-1.63-.94l-.36-2.54a.5.5 0 0 0-.5-.42h-3.84a.5.5 0 0 0-.5.42l-.36 2.54c-.58.23-1.13.54-1.63.94l-2.39-.96a.5.5 0 0 0-.6.22L2.7 8.84a.5.5 0 0 0 .12.64l2.03 1.58c-.04.31-.06.63-.06.94s.02.63.06.94L2.82 14.52a.5.5 0 0 0-.12.64l1.92 3.32a.5.5 0 0 0 .6.22l2.39-.96c.5.4 1.05.71 1.63.94l.36 2.54a.5.5 0 0 0 .5.42h3.84a.5.5 0 0 0 .5-.42l.36-2.54c.58-.23 1.13-.54 1.63-.94l2.39.96a.5.5 0 0 0 .6-.22l1.92-3.32a.5.5 0 0 0-.12-.64l-2.03-1.58ZM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7Z"/>
+            </svg>
+        </button>
+
+        <aside class="settings-panel" id="settings-panel" hidden>
+            <div class="settings-header">
+                <span>Настройки</span>
+            </div>
+
+            <label class="settings-row settings-switch">
+                <span>Показывать картинку</span>
+                <input id="show-image-toggle" type="checkbox" checked />
+            </label>
+
+            <label class="settings-row color-row">
+                <span>Акцентный цвет</span>
+                <input id="accent-color-input" type="color" value="#ff8d67" />
+            </label>
+
+            <label class="settings-range" for="work-duration-input">
+                <span>Работа: <strong id="work-duration-value">25</strong> мин</span>
+                <input id="work-duration-input" type="range" min="0" max="60" step="1" value="25" />
+            </label>
+
+            <label class="settings-range" for="rest-duration-input">
+                <span>Отдых: <strong id="rest-duration-value">10</strong> мин</span>
+                <input id="rest-duration-input" type="range" min="0" max="60" step="1" value="10" />
+            </label>
+        </aside>
+
+        <main class="panel">
+            <section class="timer-card">
+                <div class="glass-orbit"></div>
+
+                <div class="work-visual" id="work-visual" aria-hidden="true">
+                    <div class="work-visual-frame">
+                        <img src="./remove_bg_3a3e3a980db7418fb2db6be7b3c39118.jpg.webp" alt="Pomadoro" class="work-visual-image" />
+                    </div>
+                </div>
+
+                <div class="timer-stack">
+                    <div class="timer-ring" id="timer-ring">
+                        <div class="timer-core">
+                            <p class="mode-label" id="mode-label">Готов к старту</p>
+                            <div class="time" id="time-display">25:00</div>
+                            <p class="status" id="status-text"></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="controls">
+                <button class="btn btn-primary" id="work-btn" type="button">Работа 25:00</button>
+                <button class="btn btn-secondary" id="rest-btn" type="button">Отдых 10:00</button>
+                <button class="btn btn-ghost" id="pause-btn" type="button">Пауза</button>
+                <button class="btn btn-danger" id="stop-btn" type="button">Стоп</button>
+            </section>
+        </main>
+    </div>
+
+    <audio id="click-sound" preload="auto" src="./bb_click_07.wav"></audio>
+    <audio id="finish-sound" preload="auto" src="./firetrap_welldone.wav"></audio>
+
+    <script src="./js/cep.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
